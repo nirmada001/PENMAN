@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+ServiceAccountKey.json
+emotion_model/
+penman_model.py
